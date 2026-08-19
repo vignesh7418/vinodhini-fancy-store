@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vino Fancy Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            ✨ Vino Fancy Store
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart <span id="cartCount">0</span>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Welcome to <span>Vino Fancy Store</span></h1>
+
+            <p>
+                Beautiful Accessories & Fancy Collections
+            </p>
+
+            <button onclick="scrollToProducts()">
+                Shop Now 🛍️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+            onkeyup="searchProducts()"
+        >
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+
+        <h2>Our Products</h2>
+
+        <p class="subtitle">
+            Explore our latest fancy collections
+        </p>
+
+        <div class="products" id="productContainer">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <div class="product-image ">
+                    <img src="images/necklace.avif" alt="Fancy Necklace">
+                </div>
+
+                <h3>Fancy Necklace</h3>
+
+                <p>Beautiful stylish necklace</p>
+
+                <h4>₹299</h4>
+
+                <button onclick="addToCart('Fancy Necklace', 299)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="images/ring.jpg" alt="Fashion Ring">
+                </div>
+
+                <h3>Fashion Ring</h3>
+
+                <p>Elegant fashion ring</p>
+
+                <h4>₹199</h4>
+
+                <button onclick="addToCart('Fashion Ring', 199)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="images/handbag.webp" alt="Fancy Hand Bag">
+                </div>
+
+                <h3>Fancy Hand Bag</h3>
+
+                <p>Trendy stylish handbag</p>
+
+                <h4>₹599</h4>
+
+                <button onclick="addToCart('Fancy Hand Bag', 599)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                  <img src="images/glasses.webp" alt="Fashion Glasses"> 
+                </div>
+
+                <h3>Fashion Glasses</h3>
+
+                <p>Modern stylish glasses</p>
+
+                <h4>₹399</h4>
+
+                <button onclick="addToCart('Fashion Glasses', 399)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="images/Hair Accessories.jpg" alt="Hair Accessories">
+                </div>
+
+                <h3>Hair Accessories</h3>
+
+                <p>Beautiful hair accessories</p>
+
+                <h4>₹149</h4>
+
+                <button onclick="addToCart('Hair Accessories', 149)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="images/mini purse.jpg" alt="Mini Purse">
+                </div>
+
+                <h3>Mini Purse</h3>
+
+                <p>Stylish mini purse</p>
+
+                <h4>₹349</h4>
+
+                <button onclick="addToCart('Mini Purse', 349)">
+                    Add to Cart
+                </button>
+
+            </div>
+               <!-- Product 7 -->
+            <div class="product-card">
+
+               <div class="product-image"> 
+                 <img src="images/bangles.jpg" alt="Fashion Bangle">
+                
+            </div>
+                    
+                
+
+                <h3>Fashion bangle</h3>
+
+                <p>Elegant fashion bangle</p>
+
+                <h4>₹195</h4>
+
+                <button onclick="addToCart('Fashion bangle', 195)">
+                    Add to Cart
+                </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <h2>About Vino Fancy Store</h2>
+
+        <p>
+            Vino Fancy Store is your one-stop destination for
+            stylish and affordable fancy accessories.
+            We provide trendy collections with quality products
+            at affordable prices.
+        </p>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>📞 Phone: 7418079206</p>
+
+        <p>📧 Email: vickyvarathan12@gmail.com</p>
+
+        <p>📍 Tamil Nadu, India</p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Vino Fancy Store | All Rights Reserved
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
